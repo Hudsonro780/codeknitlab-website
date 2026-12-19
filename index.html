@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Company Name</title>
+  <link rel="stylesheet" href="styles.css">
+  <link href='https://fonts.googleapis.com/css?family=Exo 2' rel='stylesheet'>
+</head>
+<body>
+
+  <!-- NAV BAR -->
+  <nav>
+    <a class="logo" href="#home" aria-label="Home">
+      <img src="site-images/Logos/Logo_Horizontal_Transparent.png" alt="Company Name logo"
+           onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+      <span class="logo-fallback">Logo here</span>
+    </a>
+    <ul>
+      <li><a href="#home" data-page="home">Home</a></li>
+      <li><a href="#about" data-page="about">About</a></li>
+      <li><a href="#contact" data-page="contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <!--  HOME  -->
+    <section id="home" class="page">
+      <div class="hero">
+        <h1>CODEKNIT DATA LAB B.V.</h1>
+        <p>
+          Product Development &ndash; 
+          Data Analysis &ndash; 
+          Reporting 
+          <br>
+          Programming &ndash; 
+          Tool Development          
+        </p>      
+      </div>
+    </section>
+
+    <!--  ABOUT  -->
+    <section id="about" class="page">
+      <div class="about_card">
+        <div class = 'text'>
+          <h1>About Us</h1>
+          <br>
+          <p>
+            I'm Robert Hudson, Founder and Director of CODEKNIT DATA LAB B.V.
+            I founded the company to leverage my expertise in data work, programming, and product development such that I may help other businesses 
+            optimize their products and build innovative ways to manage their products.
+          </p>
+          <p>
+            I come with experience in data analysis, product development, reporting tool creations, and other projects leveraging code and data driven approaches.
+          </p>
+        </div>
+        <div class = 'image'>
+          <img src="site-images/other/alaska-solo.jpg" alt="RobertPic"
+               onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+        </div>
+      </div>
+      <div class="about_card">
+        <div class = 'text'>
+          <h1>For You</h1>
+          <br>
+          <p>
+            We specialize in data analysis and product development, helping businesses leverage their data to make informed decisions and drive growth.
+            We also offer personalized services to develop tools, structures, and programs that are curated to your unique situation.
+          </p>
+          <p>
+            We are committed to providing high-quality, personalized services to our clients.
+            If there are questions about how/if we can help your business, please reach out to us and we will provide a free consultation to determine how we can assist you.
+          </p>
+        </div>
+        <div class = 'image'>
+          <img src="site-images/other/canals.jpg" alt="RobertPic"
+               onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+        </div>
+      </div>      
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="page">
+      <div class="content">
+        <div class='contact-header'>
+          <h2>Contact Us</h2> 
+          <br> 
+          <h2>|</h2> 
+          <br>          
+          <img 
+            src="site-images/Logos/Logo_Horizontal_Transparent.png" 
+            alt="Company Name logo"
+            class="contact-form-logo"
+          >
+        </div>
+        <!-- <p>Email: <a href="mailto:rhudson@codeknitlab.com">rhudson@codeknitlab.com</a></p> -->
+        <p class="contact-paragraph">           
+          Contact us via the form below or email us at <a href="mailto:rhudson@codeknitlab.com">rhudson@codeknitlab.com</a>
+        </p>
+        <form action="mailto:rhudson@codeknitlab.com" method="post" enctype="text/plain">
+          <div>
+            <label for="name">Name</label>
+            <input id="name" name="name" type="text" required>
+          </div>
+          <div>
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" required>
+          </div>
+          <div>
+            <label for="timezone">Time Zone</label>
+            <select id="timezone" name="timezone" required>
+              <option value="" disabled selected>Select your time zone</option>
+              <option value="America/New_York">Eastern Time (ET)</option>
+              <option value="America/Chicago">Central Time (CT)</option>
+              <option value="America/Denver">Mountain Time (MT)</option>
+              <option value="America/Los_Angeles">Pacific Time (PT)</option>
+              <option value="Europe/London">London (GMT/BST)</option>
+              <option value="Europe/Amsterdam">Central European Time (CET/CEST)</option>
+              <option value="Other">Other</option>
+
+            </select>
+          </div>                 
+          <div>
+            <label for="message">Message</label>
+            <textarea id="message" name="message" required></textarea>
+          </div>
+          <button type="submit">Send</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-grid">
+      <!-- Row 1 -->
+      <div><div class="footer-label">Address</div>Amstel 260, 1017AL, Amsterdam</div>
+      <div><div class="footer-label">Phone</div>+00 000 000 000</div>
+      <div><div class="footer-label">Email</div><a href="mailto:rhudson@codeknitlab.com">rhudson@codeknitlab.com</a></div>
+      <div><div class="footer-label">Contact Hours</div>Mon&ndash;Fri, 9:00&ndash;17:00</div>
+      <!-- Row 2 -->
+      <div><div class="footer-label">KVK-nummer</div>42217335</div>
+      <div><div class="footer-label">BTW-Identificatienummer</div>NL870224815B01</div>
+      <div><div class="footer-label">Est. 2026</div>CodeKnit Data Lab B.V.</div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
