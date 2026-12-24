@@ -91,6 +91,27 @@ main { flex: 1; }
 .hero h1 { font-size: clamp(2.2rem, 6vw, 4.5rem); letter-spacing: -0.02em; }
 .hero p { margin-top: 1rem; font-size: clamp(1rem, 2.2vw, 1.4rem); color: var(--muted); }
 
+.home_card {
+  display: flex;
+  align-items: center;
+  background: #fff;
+  border: 1px solid #e4e7ee;
+  border-radius: 8px;
+  background: rgba(255,255,255,0.6);
+  padding: 2.5rem 2rem;
+  padding-left: 25px;
+  padding-right: 25px;
+  padding-top: 20px;
+  padding-bottom: 20px;
+  max-width: 1200px;
+  max-height: 600px;
+  margin: 3rem auto;
+}
+.home_card p {
+  font-size: clamp(1rem, 1vw, 1rem); 
+  color: #423f3f; 
+}
+
 /* About */ 
 
 .about_card {
